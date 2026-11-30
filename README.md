@@ -7,3 +7,5 @@ source crud/bin/activate \n
 The Group constructs/decorator should look like this: \n
 (crud) Hostname crud ~
 
+is this viewable?
+
